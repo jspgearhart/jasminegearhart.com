@@ -22,3 +22,6 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# Ignore README.md file until it's updated by Jasmine at site launch
+README.md
